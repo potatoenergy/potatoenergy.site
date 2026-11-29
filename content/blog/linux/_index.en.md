@@ -13,15 +13,15 @@ Setting up Linux for daily use: declarative configurations, gaming optimizations
 
 - [FS and Nix Store Recovery](nixos/fs-recovery/) - critical failures, e2fsck, hardlinks
 - [Running Foreign Apps via Distrobox](nixos/distrobox-apps/) - Ubuntu/Debian in a container
-- [Complete VR Stack Setup](nixos/vr-module/) - WiVRn, WayVR, OpenComposite, Quest 3S
+- [Complete VR Stack Setup](nixos/vr-wivrn-wayvr/) - WiVRn, WayVR, OpenComposite, Quest 3S
 
 **Gaming** - games on Linux
 
-- [steamscope.sh: Universal Steam Launcher](gaming/steamscope-linux-gaming/) - Gamescope, Gamemode, MangoHud, FSR
+- [steamscope.sh: Universal Steam Launcher](gaming/steamscope/) - Gamescope, Gamemode, MangoHud, FSR
 
 **Apps** - installation and fixes
 
-- [Flatpak: HTTP 403 Error Loading OpenH264](apps/flatpak-openh264-fix/) - replacing codec with ffmpeg-full
+- [Flatpak: HTTP 403 Error Loading OpenH264](apps/flatpak-openh264/) - replacing codec with ffmpeg-full
 
 **Utilities** - system tools
 

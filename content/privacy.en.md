@@ -12,7 +12,7 @@ hidemeta: true
 robotsNoIndex: false
 searchHidden: true
 showtoc: false
-slug: "en/privacy"
+slug: "privacy"
 title: "Privacy Policy"
 tocopen: false
 ---

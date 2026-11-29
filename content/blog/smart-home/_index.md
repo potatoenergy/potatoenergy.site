@@ -16,6 +16,6 @@ title: "Умный дом"
 
 **Meshtastic** - автономные LoRa-сети
 
-- [Часть 1: Зачем это нужно](meshtastic/heltec-v4-mesh-intro/) - теория, законность, сценарии
-- [Часть 2: Практика](meshtastic/heltec-v4-practice/) - прошивка, MQTT, первые сообщения
-- [Часть 3: Интеграции](meshtastic/heltec-v4-integrations/) - Home Assistant, Telegram, мониторинг
+- [Часть 1: Зачем это нужно](meshtastic/intro/) - теория, законность, сценарии
+- [Часть 2: Практика](meshtastic/practice/) - прошивка, MQTT, первые сообщения
+- [Часть 3: Интеграции](meshtastic/integrations/) - Home Assistant, Telegram, мониторинг

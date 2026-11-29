@@ -13,4 +13,4 @@ Materials on version control systems and development automation tools.
 
 - [Installation & Setup](git/install/) - Windows, Linux, SSH keys
 - [Submodules: Cheat Sheet](git/submodules/) - add, update, remove
-- [Bulk Delete Old GitHub Issues](git/cli-delete-issues/) - by labels and date
+- [Bulk Delete Old GitHub Issues](git/delete-issues/) - by labels and date

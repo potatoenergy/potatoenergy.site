@@ -13,4 +13,4 @@ title: "Разработка"
 
 - [Установка и настройка](git/install/) - Windows, Linux, SSH-ключи
 - [Подмодули: шпаргалка](git/submodules/) - добавление, обновление, удаление
-- [Массовое удаление старых GitHub Issues](git/cli-delete-issues/) - по меткам и дате
+- [Массовое удаление старых GitHub Issues](git/delete-issues/) - по меткам и дате

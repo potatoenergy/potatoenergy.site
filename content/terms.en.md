@@ -12,7 +12,7 @@ hidemeta: true
 robotsNoIndex: false
 searchHidden: true
 showtoc: false
-slug: "en/terms"
+slug: "terms"
 title: "Terms of Service"
 tocopen: false
 ---

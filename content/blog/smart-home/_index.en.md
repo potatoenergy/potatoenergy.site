@@ -16,6 +16,6 @@ Setting up smart home devices, local automation, and building autonomous mesh ne
 
 **Meshtastic** - autonomous LoRa networks
 
-- [Part 1: Why Bother](meshtastic/heltec-v4-mesh-intro/) - theory, legality, use cases
-- [Part 2: Practice](meshtastic/heltec-v4-practice/) - flashing, MQTT, first messages
-- [Part 3: Integrations](meshtastic/heltec-v4-integrations/) - Home Assistant, Telegram, monitoring
+- [Part 1: Why Bother](meshtastic/intro/) - theory, legality, use cases
+- [Part 2: Practice](meshtastic/practice/) - flashing, MQTT, first messages
+- [Part 3: Integrations](meshtastic/integrations/) - Home Assistant, Telegram, monitoring

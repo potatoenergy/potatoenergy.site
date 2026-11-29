@@ -13,15 +13,15 @@ title: "Linux"
 
 - [Восстановление ФС и Nix Store](nixos/fs-recovery/) - критические сбои, e2fsck, hardlinks
 - [Запуск "чужих" программ через Distrobox](nixos/distrobox-apps/) - Ubuntu/Debian в контейнере
-- [Полная настройка VR-стека](nixos/vr-module/) - WiVRn, WayVR, OpenComposite, Quest 3S
+- [Полная настройка VR-стека](nixos/vr-wivrn-wayvr/) - WiVRn, WayVR, OpenComposite, Quest 3S
 
 **Gaming** - игры на Linux
 
-- [steamscope.sh: универсальный лаунчер для Steam](gaming/steamscope-linux-gaming/) - Gamescope, Gamemode, MangoHud, FSR
+- [steamscope.sh: универсальный лаунчер для Steam](gaming/steamscope/) - Gamescope, Gamemode, MangoHud, FSR
 
 **Приложения** - установка и исправления
 
-- [Flatpak: ошибка 403 при загрузке OpenH264](apps/flatpak-openh264-fix/) - замена кодека на ffmpeg-full
+- [Flatpak: ошибка 403 при загрузке OpenH264](apps/flatpak-openh264/) - замена кодека на ffmpeg-full
 
 **Утилиты** - системные инструменты
 
